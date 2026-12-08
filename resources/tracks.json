@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:00:02+00:00",
+ "updated": "2026-12-08T12:50:20+00:00",
  "tracks": {
   "6a4707fb": {
    "href": "https://www.energyfm.ru/track/uid/6874",
@@ -35974,11 +35974,11 @@
   }
  },
  "sandbox": {
-  "counter": 13,
+  "counter": 1,
   "has_new_tracks": true,
   "finished": "2021-07-23T09:00:18+00:00",
   "page": 1,
-  "partly_parsed": "2026-12-07T10:59:42+00:00",
+  "partly_parsed": "2026-12-08T12:50:20+00:00",
   "last_exit_clean": false
  }
 }
