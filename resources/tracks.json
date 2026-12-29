@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:22:12+00:00",
+ "updated": "2026-12-29T09:09:47+00:00",
  "tracks": {
   "6a4707fb": {
    "href": "https://www.energyfm.ru/track/uid/6874",
@@ -20227,7 +20227,11 @@
    "counter": 1147,
    "sort_string": "201605_1147",
    "added": "2021-07-23T09:00:15+00:00",
-   "spotify": {}
+   "spotify": {
+    "track": "spotify:track:6LkQHLfQ1mpBgHetTwAcYJ",
+    "album": "spotify:album:2eW070IYgE9I8akUuVQd2x",
+    "image": "https://i.scdn.co/image/ab67616d0000b2732f506f6ce8f73df7a39e39f9"
+   }
   },
   "d4440bc1": {
    "href": "https://www.energyfm.ru/track/uid/5049",
@@ -35978,7 +35982,7 @@
   "has_new_tracks": true,
   "finished": "2021-07-23T09:00:18+00:00",
   "page": 1,
-  "partly_parsed": "2026-12-28T09:22:12+00:00",
+  "partly_parsed": "2026-12-29T09:09:15+00:00",
   "last_exit_clean": false
  }
 }
